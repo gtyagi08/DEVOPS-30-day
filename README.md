@@ -1,0 +1,1 @@
+This repo is for a dummy project to for DEVOps, git ops, cloud and terraform
